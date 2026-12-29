@@ -35,37 +35,37 @@
 </g>
 <path class="surface" transform="translate(20 139)" d="M6 0H754Q760 0 760 6V683Q760 711 732 711H28Q0 711 0 683V6Q0 0 6 0Z"/>
 <g class="code" xml:space="preserve">
-<text x="40" y="176"><tspan class="kw">class</tspan><tspan class="ink"> Abdullah_Alhariri:</tspan></text>
-<text x="40" y="212"><tspan class="ink">    usernames  = [</tspan><tspan class="str">"Abdullah"</tspan><tspan class="ink">, </tspan><tspan class="str">"KINGKIMABDU"</tspan><tspan class="ink">, </tspan><tspan class="str">"킹키마브두"</tspan><tspan class="ink">]</tspan></text>
-<text x="40" y="230"><tspan class="ink">    location   = </tspan><tspan class="str">"Germany"</tspan></text>
-<text x="40" y="266"><tspan class="ink">    interests  = [</tspan></text>
-<text x="40" y="284"><tspan class="ink">        </tspan><tspan class="str">"AI"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="302"><tspan class="ink">        </tspan><tspan class="str">"Technology"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="320"><tspan class="ink">        </tspan><tspan class="str">"Science"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="338"><tspan class="ink">        </tspan><tspan class="str">"Hardware &amp; Software"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="356"><tspan class="ink">        </tspan><tspan class="str">"Coding"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="374"><tspan class="ink">        </tspan><tspan class="str">"Bodybuilding"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="392"><tspan class="ink">        </tspan><tspan class="str">"Biking"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="410"><tspan class="ink">        </tspan><tspan class="str">"Table Tennis"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="428"><tspan class="ink">        </tspan><tspan class="str">"FPV Drone Flying"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="446"><tspan class="ink">        </tspan><tspan class="str">"K-Pop"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="464"><tspan class="ink">        </tspan><tspan class="str">"MINT Subjects"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="482"><tspan class="ink">        </tspan><tspan class="str">"Tinkering"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="500"><tspan class="ink">    ]</tspan></text>
-<text x="40" y="536"><tspan class="ink">    expertise  = </tspan><tspan class="str">"Very high, hands-on from hardware to AI"</tspan></text>
-<text x="40" y="572"><tspan class="ink">    favorites  = {</tspan></text>
-<text x="40" y="590"><tspan class="ink">        </tspan><tspan class="str">"color"</tspan><tspan class="ink">: </tspan><tspan class="str">"Green"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="608"><tspan class="ink">        </tspan><tspan class="str">"music"</tspan><tspan class="ink">: </tspan><tspan class="str">"K-Pop"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="626"><tspan class="ink">        </tspan><tspan class="str">"drink"</tspan><tspan class="ink">: </tspan><tspan class="str">"Coffee &amp; Matcha"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="644"><tspan class="ink">    }</tspan></text>
-<text x="40" y="680"><tspan class="ink">    philosophy = </tspan><tspan class="str">"Don't put off until tomorrow what you can do today."</tspan></text>
-<text x="40" y="716"><tspan class="ink">    </tspan><tspan class="kw">def</tspan><tspan class="ink"> approach(self):</tspan></text>
-<text x="40" y="734"><tspan class="ink">        </tspan><tspan class="kw">return</tspan><tspan class="ink"> [</tspan></text>
-<text x="40" y="752"><tspan class="ink">            </tspan><tspan class="str">"Understanding  &gt; Memorization"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="770"><tspan class="ink">            </tspan><tspan class="str">"Building       &gt; Consuming"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="788"><tspan class="ink">            </tspan><tspan class="str">"Systems        &gt; Isolated Knowledge"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="806"><tspan class="ink">            </tspan><tspan class="str">"Long run       &gt; Medicine"</tspan><tspan class="ink">,</tspan></text>
-<text x="40" y="824"><tspan class="ink">        ]</tspan></text>
+<text style="white-space:pre" x="40" y="176"><tspan class="kw">class</tspan><tspan class="ink"> Abdullah_Alhariri:</tspan></text>
+<text style="white-space:pre" x="40" y="212"><tspan class="ink">    usernames  = [</tspan><tspan class="str">"Abdullah"</tspan><tspan class="ink">, </tspan><tspan class="str">"KINGKIMABDU"</tspan><tspan class="ink">, </tspan><tspan class="str">"킹키마브두"</tspan><tspan class="ink">]</tspan></text>
+<text style="white-space:pre" x="40" y="230"><tspan class="ink">    location   = </tspan><tspan class="str">"Germany"</tspan></text>
+<text style="white-space:pre" x="40" y="266"><tspan class="ink">    interests  = [</tspan></text>
+<text style="white-space:pre" x="40" y="284"><tspan class="ink">        </tspan><tspan class="str">"AI"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="302"><tspan class="ink">        </tspan><tspan class="str">"Technology"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="320"><tspan class="ink">        </tspan><tspan class="str">"Science"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="338"><tspan class="ink">        </tspan><tspan class="str">"Hardware &amp; Software"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="356"><tspan class="ink">        </tspan><tspan class="str">"Coding"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="374"><tspan class="ink">        </tspan><tspan class="str">"Bodybuilding"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="392"><tspan class="ink">        </tspan><tspan class="str">"Biking"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="410"><tspan class="ink">        </tspan><tspan class="str">"Table Tennis"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="428"><tspan class="ink">        </tspan><tspan class="str">"FPV Drone Flying"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="446"><tspan class="ink">        </tspan><tspan class="str">"K-Pop"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="464"><tspan class="ink">        </tspan><tspan class="str">"MINT Subjects"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="482"><tspan class="ink">        </tspan><tspan class="str">"Tinkering"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="500"><tspan class="ink">    ]</tspan></text>
+<text style="white-space:pre" x="40" y="536"><tspan class="ink">    expertise  = </tspan><tspan class="str">"Very high, hands-on from hardware to AI"</tspan></text>
+<text style="white-space:pre" x="40" y="572"><tspan class="ink">    favorites  = {</tspan></text>
+<text style="white-space:pre" x="40" y="590"><tspan class="ink">        </tspan><tspan class="str">"color"</tspan><tspan class="ink">: </tspan><tspan class="str">"Green"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="608"><tspan class="ink">        </tspan><tspan class="str">"music"</tspan><tspan class="ink">: </tspan><tspan class="str">"K-Pop"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="626"><tspan class="ink">        </tspan><tspan class="str">"drink"</tspan><tspan class="ink">: </tspan><tspan class="str">"Coffee &amp; Matcha"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="644"><tspan class="ink">    }</tspan></text>
+<text style="white-space:pre" x="40" y="680"><tspan class="ink">    philosophy = </tspan><tspan class="str">"Don't put off until tomorrow what you can do today."</tspan></text>
+<text style="white-space:pre" x="40" y="716"><tspan class="ink">    </tspan><tspan class="kw">def</tspan><tspan class="ink"> approach(self):</tspan></text>
+<text style="white-space:pre" x="40" y="734"><tspan class="ink">        </tspan><tspan class="kw">return</tspan><tspan class="ink"> [</tspan></text>
+<text style="white-space:pre" x="40" y="752"><tspan class="ink">            </tspan><tspan class="str">"Understanding  &gt; Memorization"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="770"><tspan class="ink">            </tspan><tspan class="str">"Building       &gt; Consuming"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="788"><tspan class="ink">            </tspan><tspan class="str">"Systems        &gt; Isolated Knowledge"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="806"><tspan class="ink">            </tspan><tspan class="str">"Long run       &gt; Medicine"</tspan><tspan class="ink">,</tspan></text>
+<text style="white-space:pre" x="40" y="824"><tspan class="ink">        ]</tspan></text>
 </g>
 </g>
 </svg>
